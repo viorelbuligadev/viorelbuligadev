@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" font-family="'JetBrains Mono','Cascadia Mono','SF Mono','DejaVu Sans Mono','Liberation Mono',Consolas,monospace" font-size="14" xml:space="preserve">
+  <style>
+    .art { fill: #8b949e; }
+    .hdr { fill: #7ee787; font-weight: bold; }
+    .sep { fill: #484f58; }
+    .key { fill: #e3b341; }
+    .val { fill: #c9d1d9; }
+  </style>
+  <text x="16" y="89" class="art">  ╔══════════════════════════════╗</text>
+  <text x="16" y="110" class="art">  ║                              ║</text>
+  <text x="16" y="131" class="art">  ║   ██╗   ██╗ ██████╗          ║</text>
+  <text x="16" y="152" class="art">  ║   ██║   ██║ ██╔══██╗         ║</text>
+  <text x="16" y="173" class="art">  ║   ██║   ██║ ██████╔╝         ║</text>
+  <text x="16" y="194" class="art">  ║   ╚██╗ ██╔╝ ██╔══██╗         ║</text>
+  <text x="16" y="215" class="art">  ║    ╚████╔╝  ██████╔╝         ║</text>
+  <text x="16" y="236" class="art">  ║     ╚═══╝   ╚═════╝          ║</text>
+  <text x="16" y="257" class="art">  ║                              ║</text>
+  <text x="16" y="278" class="art">  ║    .NET · Azure · AWS · AI   ║</text>
+  <text x="16" y="299" class="art">  ║                              ║</text>
+  <text x="16" y="320" class="art">  ╚══════════════════════════════╝</text>
+  <text x="360" y="26"><tspan class="hdr">viorel@buliga</tspan><tspan class="sep"> ────────────────────────────────────────────</tspan></text>
+  <text x="360" y="47"><tspan class="key">- Role: ................ </tspan><tspan class="val">Senior AI / .NET / Cloud Engineer</tspan></text>
+  <text x="360" y="68"><tspan class="key">- Uptime: .............. </tspan><tspan class="val">9+ years of experience</tspan></text>
+  <text x="360" y="110"><tspan class="sep">─ </tspan><tspan class="hdr">Specialization</tspan><tspan class="sep"> ────────────────────────────────────────</tspan></text>
+  <text x="360" y="131"><tspan class="key">- Architecture: ........ </tspan><tspan class="val">.NET cloud-native microservices</tspan></text>
+  <text x="360" y="152"><tspan class="key">- Cloud: ............... </tspan><tspan class="val">Azure, AWS</tspan></text>
+  <text x="360" y="173"><tspan class="key">- Currently: ........... </tspan><tspan class="val">Agentic coding workflows (Claude Code)</tspan></text>
+  <text x="360" y="194"><tspan class="val">                         on .NET projects</tspan></text>
+  <text x="360" y="236"><tspan class="sep">─ </tspan><tspan class="hdr">Domains</tspan><tspan class="sep"> ───────────────────────────────────────────────</tspan></text>
+  <text x="360" y="257"><tspan class="key">- Energy: .............. </tspan><tspan class="val">ETRM</tspan></text>
+  <text x="360" y="278"><tspan class="key">- Engineering: ......... </tspan><tspan class="val">Civil Engineering, BIM</tspan></text>
+  <text x="360" y="299"><tspan class="key">- Commerce: ............ </tspan><tspan class="val">E-Commerce</tspan></text>
+  <text x="360" y="341"><tspan class="sep">─ </tspan><tspan class="hdr">Contact</tspan><tspan class="sep"> ───────────────────────────────────────────────</tspan></text>
+  <text x="360" y="362"><tspan class="key">- Email: ............... </tspan><tspan class="val">viorel.buliga.dev@gmail.com</tspan></text>
+  <text x="360" y="383"><tspan class="key">- LinkedIn: ............ </tspan><tspan class="val">in/viorel-buliga</tspan></text>
+  <text x="360" y="404"><tspan class="key">- Status: .............. </tspan><tspan class="val">Open to remote &amp; international</tspan></text>
+  <text x="360" y="425"><tspan class="val">                         contract opportunities (B2B)</tspan></text>
+</svg>
